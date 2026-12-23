@@ -4,6 +4,7 @@ A Chromium Manifest V3 extension (`v4.0.16`) that saves videos locally as MP4 fi
 
 ## Install
 
+- **Microsoft Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cbpjmfjmbaaacjineedolhnbaodjpcpc)
 - **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tellatv-downloader/)
 - **Chrome, Brave, Opera, Vivaldi (Manual install):** `tellatv-downloader-v4.0.16.zip` from [GitHub Releases](https://github.com/GanjaFarmer/tellatv-downloader/releases) — see *Loading Unpacked Locally*.
 
